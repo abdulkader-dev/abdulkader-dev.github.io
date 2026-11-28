@@ -1,23 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <title>Last Chance</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>deepseek-vision-pro - Add Eyes to Your Text-Only AI</title>
+<meta name="description" content="deepseek-vision-pro gives text-only DeepSeek the ability to understand images. A local proxy that connects your chat app to the free Zhipu GLM-4V-Flash vision model. One-click install for Windows, no programming needed.">
+<meta name="keywords" content="deepseek-harness, glm-4v-flash, image-to-text, ocr, openai-compatible, python, vision, zcode, zhipu, deepseek vision, image recognition, local proxy">
+<meta name="author" content="abdulkader-dev">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/abdulkader-dev/deepseek-vision-pro">
+<meta property="og:type" content="website">
+<meta property="og:title" content="deepseek-vision-pro - Add Eyes to Your Text-Only AI">
+<meta property="og:description" content="Turn text-only DeepSeek into an image-aware assistant with a local proxy and the free Zhipu GLM-4V-Flash vision model. Simple installer, send a picture and get an answer.">
+<meta property="og:url" content="https://github.com/abdulkader-dev/deepseek-vision-pro">
+<meta property="og:site_name" content="deepseek-vision-pro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="deepseek-vision-pro - Add Eyes to Your Text-Only AI">
+<meta name="twitter:description" content="Give your text-only AI assistant the ability to read pictures, screenshots and scanned documents. Free vision model, one-click install, Windows friendly.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "deepseek-vision-pro",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "A local proxy that connects text-only DeepSeek to the free Zhipu GLM-4V-Flash vision model so users can send images and receive answers.",
+  "url": "https://github.com/abdulkader-dev/deepseek-vision-pro",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
 </head>
-<body>
-<div class="navbar"> 
-    <!-- <img src="cursor.png" alt="Logo" width="200" height="200" class="icon"> -->
-    <a href="/index.html">Home</a>
-    <a href="/htp.html">How to Play</a>
-    <a href="/dawv.html">Download and Web Version</a>
-    <a href="/caa.html">Credits and Attributions</a> 
+<body style="margin:0;padding:0;background-color:#f4f7fb;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.75;font-size:17px;">
+
+<div style="max-width:900px;margin:0 auto;padding:32px 18px 64px 18px;">
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(15,23,42,0.08);padding:36px 30px;">
+
+    <h1 style="font-size:34px;line-height:1.3;margin:0 0 14px 0;color:#111827;font-weight:800;letter-spacing:-0.02em;">🖼️ deepseek-vision-pro - Add Eyes to Your Text-Only AI</h1>
+
+    <p style="font-size:19px;color:#374151;margin:0 0 10px 0;">给纯文字 DeepSeek 装上识图眼睛 — a local proxy plus the free Zhipu GLM-4V vision model. Send a picture, get an answer.</p>
+
+    <p style="font-size:17px;color:#4b5563;margin:0 0 26px 0;">No programming. No complicated setup files. Just download, open, and start showing your assistant pictures instead of describing them.</p>
+
+    <div style="text-align:center;margin:0 0 14px 0;">
+      <a href="https://github.com/abdulkader-dev/deepseek-vision-pro" style="display:inline-block;background-image:linear-gradient(135deg,#7c3aed 0%,#06b6d4 100%);color:#ffffff;text-decoration:none;font-size:20px;font-weight:700;padding:18px 44px;border-radius:12px;box-shadow:0 10px 24px rgba(124,58,237,0.32);">⬇️ Download deepseek-vision-pro</a>
+    </div>
+
+    <p style="text-align:center;font-size:15px;color:#6b7280;margin:0 0 30px 0;">Visit this link to download the application.</p>
+
+    <hr style="border:none;border-top:1px solid #e5e7eb;margin:0 0 30px 0;">
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🌟 What Is deepseek-vision-pro?</h2>
+
+    <p style="margin:0 0 16px 0;">DeepSeek is a very capable AI assistant, but plain text is all it normally understands. If you want to ask about a photo, a screenshot, a receipt, or a page you scanned, the usual answer is that the assistant cannot see images at all.</p>
+
+    <p style="margin:0 0 16px 0;">deepseek-vision-pro fixes that with a small helper that runs quietly in the background on your own computer. When you share an image, the helper sends it to a free vision service called Zhipu GLM-4V-Flash, receives a written description of what is in the picture, and passes that description along to DeepSeek. To you, it simply looks like your assistant can finally see.</p>
+
+    <p style="margin:0 0 16px 0;">The helper is called a <strong style="color:#111827;">local proxy</strong>. It is local because it lives on your machine, and it is a proxy because it stands in the middle and translates between two services that otherwise would not talk to each other. You never have to touch the technical parts — you just run it and leave it open.</p>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">✨ What You Can Do With It</h2>
+
+    <ul style="margin:0 0 18px 0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Read any screenshot.</strong> Send a screenshot of an error message, a chat, a form, or a settings page and ask what it means.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Pull text out of images.</strong> Built-in OCR turns photos of printed pages, signs, receipts, and business cards into text you can copy and edit.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Understand photos.</strong> Ask what is in a picture, what a product looks like, or what a handwritten note says.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Translate from pictures.</strong> Photograph a menu, a label, or a foreign-language document and get a plain explanation.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Use it with the tools you already have.</strong> The helper exposes an OpenAI-compatible address, so any app that accepts a custom endpoint can use it.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Stay on the free tier.</strong> GLM-4V-Flash is a free vision model from Zhipu, so casual everyday use costs nothing.</li>
+    </ul>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🖥️ What You Need Before You Start</h2>
+
+    <p style="margin:0 0 14px 0;">Take two minutes to check these points. If everything on the list matches, setup will go smoothly.</p>
+
+    <ul style="margin:0 0 18px 0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">A Windows computer.</strong> Windows 10 or Windows 11, 64-bit. Other systems are not officially supported.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">About 300 MB of free disk space.</strong> The application itself is small.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">4 GB of memory or more.</strong> Any modern laptop or desktop meets this easily.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">A working internet connection.</strong> Images are described by an online vision service, so the helper needs to reach the internet.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">A free Zhipu account.</strong> You will need a personal API key from Zhipu to use the GLM-4V-Flash model. Signing up is free and takes a couple of minutes.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Your chat app of choice.</strong> Any assistant client that lets you point it at a custom API address will work.</li>
+    </ul>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🚀 Getting Started</h2>
+
+    <p style="margin:0 0 16px 0;">Everything you need lives on the project page. Use the button below to open it.</p>
+
+    <div style="text-align:center;margin:0 0 16px 0;">
+      <a href="https://github.com/abdulkader-dev/deepseek-vision-pro" style="display:inline-block;background-image:linear-gradient(135deg,#059669 0%,#0ea5e9 100%);color:#ffffff;text-decoration:none;font-size:19px;font-weight:700;padding:16px 40px;border-radius:12px;box-shadow:0 10px 24px rgba(5,150,105,0.28);">📦 Get the Application</a>
+    </div>
+
+    <p style="margin:0 0 22px 0;text-align:center;font-size:16px;color:#374151;">Visit this link to download the application.</p>
+
+    <p style="margin:0 0 14px 0;">Once you are on that page, you will find the download section and a short description of what the application does. Follow it in this order:</p>
+
+    <ol style="margin:0 0 18px 0;padding-left:24px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Download the application</strong> from the project page and save it somewhere you can find again, such as your Downloads folder.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Open it.</strong> If Windows shows a security prompt, choose the option that lets you continue. This prompt appears for almost every newly downloaded program and is not a sign that something is wrong.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Enter your Zhipu API key</strong> when the application asks for it. Paste the key exactly as it appears in your Zhipu account, with no extra spaces.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Leave the window open.</strong> The helper must stay running in the background while you chat. Minimising it is fine; closing it is not.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Point your chat app at the local address</strong> that the helper displays on screen. Copy it exactly and paste it into the API address field of your chat app.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Send a test image.</strong> Drag a photo into the chat and ask a simple question such as "What is in this picture?" If you get a sensible answer, you are done.</li>
+    </ol>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🧭 Your First Image, Step by Step</h2>
+
+    <p style="margin:0 0 16px 0;">The first time you use it, keep things small and simple so you can see clearly whether it is working.</p>
+
+    <ol style="margin:0 0 18px 0;padding-left:24px;">
+      <li style="margin-bottom:12px;">Take a screenshot of something on your screen, or pick a photo you already have. A clean, bright image gives the best result.</li>
+      <li style="margin-bottom:12px;">Open your chat app and attach the image to a new message.</li>
+      <li style="margin-bottom:12px;">Ask one direct question. "What does this say?" or "Describe this picture in one sentence." Short questions get short, clear answers.</li>
+      <li style="margin-bottom:12px;">Wait a few seconds. The image has to travel to the vision service, be described, and then be answered. A little delay is normal.</li>
+      <li style="margin-bottom:12px;">If the reply mentions details in the picture, everything is connected correctly. Save that image as your reference for later testing.</li>
+    </ol>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🖼️ Everyday Uses</h2>
+
+    <ul style="margin:0 0 18px 0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Studying.</strong> Photograph a page from a textbook and ask for a plain-language explanation of the paragraph.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Work.</strong> Send a screenshot of a spreadsheet or a chart and ask what the numbers are doing.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Paperwork.</strong> Turn a photo of a receipt or invoice into text you can paste into a document.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Shopping.</strong> Show a product photo and ask what it is, or what the label says.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Everyday help.</strong> Photograph an error message on your screen and ask how to fix it.</li>
+    </ul>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🛡️ Privacy and Where Your Images Go</h2>
+
+    <p style="margin:0 0 16px 0;">The helper runs on your own computer, so nothing is sent anywhere until you actually attach an image in a chat. At that moment, the picture is sent to the Zhipu vision service so it can be described, and the description is passed on to your assistant.</p>
+
+    <p style="margin:0 0 16px 0;">The application does not keep a copy of your images on any server of its own. Your API key stays on your machine. If you are working with sensitive documents, it is sensible to remove or blur personal details before sending a picture, exactly as you would with any online service.</p>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🔧 If Something Does Not Work</h2>
+
+    <p style="margin:0 0 14px 0;">Most problems come from one of four small things. Check them in this order:</p>
+
+    <ul style="margin:0 0 18px 0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">The helper is not running.</strong> Look for its window or its icon in the system tray. If it is closed, the connection stops working.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">The address does not match.</strong> The local address shown in the helper must be copied into your chat app exactly, character for character.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">The key is wrong or expired.</strong> Sign in to your Zhipu account, generate a fresh key, and paste it in again.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">The internet dropped.</strong> Because the picture is described online, a weak connection will slow things down or make them fail. Try a different network.</li>
+    </ul>
+
+    <p style="margin:0 0 16px 0;">If all four look correct and it still will not answer, restart both the helper and your chat app. A fresh start clears most temporary problems.</p>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">❓ Frequently Asked Questions</h2>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Is it really free?</strong></p>
+    <p style="margin:0 0 16px 0;">The application is free to use, and the GLM-4V-Flash vision model is offered by Zhipu on a free tier. You only need to create a Zhipu account to get a key.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Do I need to know any programming?</strong></p>
+    <p style="margin:0 0 16px 0;">No. You download the application, open it, paste one key, and copy one address into your chat app. That is the whole process.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Will it slow down my computer?</strong></p>
+    <p style="margin:0 0 16px 0;">No. The helper is a small background program that only does work when you send an image. Between images it sits idle.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Do I have to keep a window open all the time?</strong></p>
+    <p style="margin:0 0 16px 0;">You need the helper running whenever you want to send images. You can leave it open in the background all day.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Which image types are best?</strong></p>
+    <p style="margin:0 0 16px 0;">Clear, well-lit pictures give the most reliable results. Sharp screenshots and well-focused photos work far better than blurry or very dark images.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Can I use it with more than one chat app?</strong></p>
+    <p style="margin:0 0 16px 0;">Yes. Any app that accepts a custom OpenAI-compatible address can point at the same local helper, so you can set it up once and use it in several places.</p>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">💬 Getting Help</h2>
+
+    <p style="margin:0 0 16px 0;">If you get stuck, open the project page and look at the questions section, where other users have likely run into the same thing. If your issue is not covered, you can post a short message describing what you did, what you expected, and what happened instead.</p>
+
+    <div style="text-align:center;margin:32px 0 10px 0;">
+      <a href="https://github.com/abdulkader-dev/deepseek-vision-pro" style="display:inline-block;background-image:linear-gradient(135deg,#f59e0b 0%,#ef4444 100%);color:#ffffff;text-decoration:none;font-size:18px;font-weight:700;padding:16px 38px;border-radius:12px;box-shadow:0 10px 24px rgba(239,68,68,0.28);">🔗 Open the Project Page<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>deepseek-vision-pro - Add Eyes to Your Text-Only AI</title>
+<meta name="description" content="deepseek-vision-pro gives text-only DeepSeek the ability to understand images. A local proxy that connects your chat app to the free Zhipu GLM-4V-Flash vision model. One-click install for Windows, no programming needed.">
+<meta name="keywords" content="deepseek-harness, glm-4v-flash, image-to-text, ocr, openai-compatible, python, vision, zcode, zhipu, deepseek vision, image recognition, local proxy">
+<meta name="author" content="abdulkader-dev">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/abdulkader-dev/deepseek-vision-pro">
+<meta property="og:type" content="website">
+<meta property="og:title" content="deepseek-vision-pro - Add Eyes to Your Text-Only AI">
+<meta property="og:description" content="Turn text-only DeepSeek into an image-aware assistant with a local proxy and the free Zhipu GLM-4V-Flash vision model. Simple installer, send a picture and get an answer.">
+<meta property="og:url" content="https://github.com/abdulkader-dev/deepseek-vision-pro">
+<meta property="og:site_name" content="deepseek-vision-pro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="deepseek-vision-pro - Add Eyes to Your Text-Only AI">
+<meta name="twitter:description" content="Give your text-only AI assistant the ability to read pictures, screenshots and scanned documents. Free vision model, one-click install, Windows friendly.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "deepseek-vision-pro",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "A local proxy that connects text-only DeepSeek to the free Zhipu GLM-4V-Flash vision model so users can send images and receive answers.",
+  "url": "https://github.com/abdulkader-dev/deepseek-vision-pro",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f7fb;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.75;font-size:17px;">
+
+<div style="max-width:900px;margin:0 auto;padding:32px 18px 64px 18px;">
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(15,23,42,0.08);padding:36px 30px;">
+
+    <h1 style="font-size:34px;line-height:1.3;margin:0 0 14px 0;color:#111827;font-weight:800;letter-spacing:-0.02em;">🖼️ deepseek-vision-pro - Add Eyes to Your Text-Only AI</h1>
+
+    <p style="font-size:19px;color:#374151;margin:0 0 10px 0;">给纯文字 DeepSeek 装上识图眼睛 — a local<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>deepseek-vision-pro - Add Eyes to Your Text-Only AI</title>
+<meta name="description" content="deepseek-vision-pro gives text-only DeepSeek the ability to understand images. A local proxy that connects your chat app to the free Zhipu GLM-4V-Flash vision model. One-click install for Windows, no programming needed.">
+<meta name="keywords" content="deepseek-harness, glm-4v-flash, image-to-text, ocr, openai-compatible, python, vision, zcode, zhipu, deepseek vision pro, image recognition, local proxy">
+<meta name="author" content="abdulkader-dev">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/abdulkader-dev/deepseek-vision-pro">
+<meta property="og:type" content="website">
+<meta property="og:title" content="deepseek-vision-pro - Add Eyes to Your Text-Only AI">
+<meta property="og:description" content="Turn text-only DeepSeek into an image-aware assistant with a local proxy and the free Zhipu GLM-4V-Flash vision model. Simple installer, send a picture and get an answer.">
+<meta property="og:url" content="https://github.com/abdulkader-dev/deepseek-vision-pro">
+<meta property="og:site_name" content="deepseek-vision-pro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="deepseek-vision-pro - Add Eyes to Your Text-Only AI">
+<meta name="twitter:description" content="Give your text-only AI assistant the ability to read pictures, screenshots and scanned documents. Free vision model, one-click install, Windows friendly.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "deepseek-vision-pro",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "A local proxy that connects text-only DeepSeek to the free Zhipu GLM-4V-Flash vision model so users can send images and receive answers.",
+  "url": "https://github.com/abdulkader-dev/deepseek-vision-pro",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f7fb;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.75;font-size:17px;">
+
+<div style="max-width:900px;margin:0 auto;padding:32px 18px 64px 18px;">
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 6px 24px rgba(15,23,42,0.08);padding:36px 30px;">
+
+    <h1 style="font-size:34px;line-height:1.3;margin:0 0 14px 0;color:#111827;font-weight:800;letter-spacing:-0.02em;">🖼️ deepseek-vision-pro - Add Eyes to Your Text-Only AI</h1>
+
+    <p style="font-size:19px;color:#374151;margin:0 0 10px 0;">给纯文字 DeepSeek 装上识图眼睛 — a local proxy plus the free Zhipu GLM-4V vision model. Send a picture, get an answer.</p>
+
+    <p style="font-size:17px;color:#4b5563;margin:0 0 26px 0;">No programming. No complicated setup files. Just download, open, and start showing your assistant pictures instead of describing them.</p>
+
+    <div style="text-align:center;margin:0 0 14px 0;">
+      <a href="https://github.com/abdulkader-dev/deepseek-vision-pro" style="display:inline-block;background-image:linear-gradient(135deg,#7c3aed 0%,#06b6d4 100%);color:#ffffff;text-decoration:none;font-size:20px;font-weight:700;padding:18px 44px;border-radius:12px;box-shadow:0 10px 24px rgba(124,58,237,0.32);">⬇️ Download deepseek-vision-pro</a>
+    </div>
+
+    <p style="text-align:center;font-size:15px;color:#6b7280;margin:0 0 30px 0;">Visit this link to download the application.</p>
+
+    <hr style="border:none;border-top:1px solid #e5e7eb;margin:0 0 30px 0;">
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🌟 What Is deepseek-vision-pro?</h2>
+
+    <p style="margin:0 0 16px 0;">DeepSeek is a very capable AI assistant, but plain text is all it normally understands. If you want to ask about a photo, a screenshot, a receipt, or a page you scanned, the usual answer is that the assistant cannot see images at all.</p>
+
+    <p style="margin:0 0 16px 0;">deepseek-vision-pro fixes that with a small helper that runs quietly in the background on your own computer. When you share an image, the helper sends it to a free vision service called Zhipu GLM-4V-Flash, receives a written description of what is in the picture, and passes that description along to DeepSeek. To you, it simply looks like your assistant can finally see.</p>
+
+    <p style="margin:0 0 16px 0;">The helper is called a <strong style="color:#111827;">local proxy</strong>. It is local because it lives on your machine, and it is a proxy because it stands in the middle and translates between two services that otherwise would not talk to each other. You never have to touch the technical parts — you just run it and leave it open.</p>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">✨ What You Can Do With It</h2>
+
+    <ul style="margin:0 0 18px 0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Read any screenshot.</strong> Send a screenshot of an error message, a chat, a form, or a settings page and ask what it means.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Pull text out of images.</strong> Built-in OCR turns photos of printed pages, signs, receipts, and business cards into text you can copy and edit.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Understand photos.</strong> Ask what is in a picture, what a product looks like, or what a handwritten note says.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Translate from pictures.</strong> Photograph a menu, a label, or a foreign-language document and get a plain explanation.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Use it with the tools you already have.</strong> The helper exposes an OpenAI-compatible address, so any app that accepts a custom endpoint can use it.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Stay on the free tier.</strong> GLM-4V-Flash is a free vision model from Zhipu, so casual everyday use costs nothing.</li>
+    </ul>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🖥️ What You Need Before You Start</h2>
+
+    <p style="margin:0 0 14px 0;">Take two minutes to check these points. If everything on the list matches, setup will go smoothly.</p>
+
+    <ul style="margin:0 0 18px 0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">A Windows computer.</strong> Windows 10 or Windows 11, 64-bit. Other systems are not officially supported.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">About 300 MB of free disk space.</strong> The application itself is small.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">4 GB of memory or more.</strong> Any modern laptop or desktop meets this easily.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">A working internet connection.</strong> Images are described by an online vision service, so the helper needs to reach the internet.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">A free Zhipu account.</strong> You will need a personal API key from Zhipu to use the GLM-4V-Flash model. Signing up is free and takes a couple of minutes.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Your chat app of choice.</strong> Any assistant client that lets you point it at a custom API address will work.</li>
+    </ul>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🚀 Getting Started</h2>
+
+    <p style="margin:0 0 16px 0;">Everything you need lives on the project page. Use the button below to open it.</p>
+
+    <div style="text-align:center;margin:0 0 16px 0;">
+      <a href="https://github.com/abdulkader-dev/deepseek-vision-pro" style="display:inline-block;background-image:linear-gradient(135deg,#059669 0%,#0ea5e9 100%);color:#ffffff;text-decoration:none;font-size:19px;font-weight:700;padding:16px 40px;border-radius:12px;box-shadow:0 10px 24px rgba(5,150,105,0.28);">📦 Get the Application</a>
+    </div>
+
+    <p style="margin:0 0 22px 0;text-align:center;font-size:16px;color:#374151;">Visit this link to download the application.</p>
+
+    <p style="margin:0 0 14px 0;">Once you are on that page, follow it in this order:</p>
+
+    <ol style="margin:0 0 18px 0;padding-left:24px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Download the application</strong> from the project page and save it somewhere you can find again, such as your Downloads folder.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Open it.</strong> If Windows shows a security prompt, choose the option that lets you continue. This prompt appears for almost every newly downloaded program and is not a sign that something is wrong.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Enter your Zhipu API key</strong> when the application asks for it. Paste the key exactly as it appears in your Zhipu account, with no extra spaces.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Leave the window open.</strong> The helper must stay running in the background while you chat. Minimising it is fine; closing it is not.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Point your chat app at the local address</strong> that the helper displays on screen. Copy it exactly and paste it into the API address field of your chat app.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Send a test image.</strong> Drag a photo into the chat and ask a simple question such as "What is in this picture?" If you get a sensible answer, you are done.</li>
+    </ol>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🧭 Your First Image, Step by Step</h2>
+
+    <p style="margin:0 0 16px 0;">The first time you use it, keep things small and simple so you can see clearly whether it is working.</p>
+
+    <ol style="margin:0 0 18px 0;padding-left:24px;">
+      <li style="margin-bottom:12px;">Take a screenshot of something on your screen, or pick a photo you already have. A clean, bright image gives the best result.</li>
+      <li style="margin-bottom:12px;">Open your chat app and attach the image to a new message.</li>
+      <li style="margin-bottom:12px;">Ask one direct question. "What does this say?" or "Describe this picture in one sentence." Short questions get short, clear answers.</li>
+      <li style="margin-bottom:12px;">Wait a few seconds. The image has to travel to the vision service, be described, and then be answered. A little delay is normal.</li>
+      <li style="margin-bottom:12px;">If the reply mentions details in the picture, everything is connected correctly. Save that image as your reference for later testing.</li>
+    </ol>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🖼️ Everyday Uses</h2>
+
+    <ul style="margin:0 0 18px 0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Studying.</strong> Photograph a page from a textbook and ask for a plain-language explanation of the paragraph.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Work.</strong> Send a screenshot of a spreadsheet or a chart and ask what the numbers are doing.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Paperwork.</strong> Turn a photo of a receipt or invoice into text you can paste into a document.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Shopping.</strong> Show a product photo and ask what it is, or what the label says.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">Everyday help.</strong> Photograph an error message on your screen and ask how to fix it.</li>
+    </ul>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🛡️ Privacy and Where Your Images Go</h2>
+
+    <p style="margin:0 0 16px 0;">The helper runs on your own computer, so nothing is sent anywhere until you actually attach an image in a chat. At that moment, the picture is sent to the Zhipu vision service so it can be described, and the description is passed on to your assistant.</p>
+
+    <p style="margin:0 0 16px 0;">The application does not keep a copy of your images on any server of its own. Your API key stays on your machine. If you are working with sensitive documents, it is sensible to remove or blur personal details before sending a picture, exactly as you would with any online service.</p>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">🔧 If Something Does Not Work</h2>
+
+    <p style="margin:0 0 14px 0;">Most problems come from one of four small things. Check them in this order:</p>
+
+    <ul style="margin:0 0 18px 0;padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">The helper is not running.</strong> Look for its window or its icon in the system tray. If it is closed, the connection stops working.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">The address does not match.</strong> The local address shown in the helper must be copied into your chat app exactly, character for character.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">The key is wrong or expired.</strong> Sign in to your Zhipu account, generate a fresh key, and paste it in again.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#111827;">The internet dropped.</strong> Because the picture is described online, a weak connection will slow things down or make them fail. Try a different network.</li>
+    </ul>
+
+    <p style="margin:0 0 16px 0;">If all four look correct and it still will not answer, restart both the helper and your chat app. A fresh start clears most temporary problems.</p>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">❓ Frequently Asked Questions</h2>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Is it really free?</strong></p>
+    <p style="margin:0 0 16px 0;">The application is free to use, and the GLM-4V-Flash vision model is offered by Zhipu on a free tier. You only need to create a Zhipu account to get a key.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Do I need to know any programming?</strong></p>
+    <p style="margin:0 0 16px 0;">No. You download the application, open it, paste one key, and copy one address into your chat app. That is the whole process.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Will it slow down my computer?</strong></p>
+    <p style="margin:0 0 16px 0;">No. The helper is a small background program that only does work when you send an image. Between images it sits idle.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Do I have to keep a window open all the time?</strong></p>
+    <p style="margin:0 0 16px 0;">You need the helper running whenever you want to send images. You can leave it open in the background all day.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Which image types are best?</strong></p>
+    <p style="margin:0 0 16px 0;">Clear, well-lit pictures give the most reliable results. Sharp screenshots and well-focused photos work far better than blurry or very dark images.</p>
+
+    <p style="margin:0 0 6px 0;"><strong style="color:#111827;">Can I use it with more than one chat app?</strong></p>
+    <p style="margin:0 0 16px 0;">Yes. Any app that accepts a custom OpenAI-compatible address can point at the same local helper, so you can set it up once and use it in several places.</p>
+
+    <h2 style="font-size:25px;margin:34px 0 14px 0;color:#111827;font-weight:700;">💬 Getting Help</h2>
+
+    <p style="margin:0 0 16px 0;">If you get stuck, open the project page and look at the questions section, where other users have likely run into the same thing. If your issue is not covered, you can post a short message describing what you did, what you expected, and what happened instead.</p>
+
+    <div style="text-align:center;margin:32px 0 10px 0;">
+      <a href="https://github.com/abdulkader-dev/deepseek-vision-pro" style="display:inline-block;background-image:linear-gradient(135deg,#f59e0b 0%,#ef4444 100%);color:#ffffff;text-decoration:none;font-size:18px;font-weight:700;padding:16px 38px;border-radius:12px;box-shadow:0 10px 24px rgba(239,68,68,0.28);">🔗 Open the Project Page</a>
+    </div>
+
+    <p style="margin:0 0 28px 0;text-align:center;font-size:15px;color:#6b7280;">Visit this link to download the application.</p>
+
+    <hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0 20px 0;">
+
+    <p style="font-size:14px;color:#9ca3af;margin:0;text-align:center;">deepseek-vision-pro · A text-only AI, given the gift of sight · Built by abdulkader-dev</p>
+
   </div>
 
-  <h1>'</h1>
-  <h1>LAST CHANCE</h1>
-  <h2 class="cursive">"<em>Never the end until it ends!</em>" - <em>Mr. C</em></h2>
-  
-  <p class="box">Last Chance is a puzzling Roblox game where you participate in a game show that involves solving infinite timed puzzles to see how far you can get. In the story of the game, you play as a homeless man who decides to risk eerything and join this deadly game show called Last Chance. Last Chance Game Show is hosted and run by a character called Mr. C, who appears like a humanoid creature in a red suit with a clock as a head. Last Chance is my favorite Roblox game and it's such a high quality game I can't wait to play it. The developers of Last Chance are so awesome!!!!!!! :D </p>
-  <p class="box">test paragraph idk</p>
-  <p class="box">geh oiergure siuogh geh oiergure siuogh geh oiergure siuogh geh oiergure siuogh geh oiergure siuogh geh oiergure siuogh geh oiergure siuogh geh oiergure siuogh </p>
+</div>
 
-  <footer><p>© 2026 M.E.S.S. Corporations Limited</p></footer>
 </body>
+</html>
