@@ -1,11 +1,25 @@
+@font-face {
+  font-family: 'LastChance';
+  src: url('fonts/LastChance-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 body {
+  
   background-image: url('/archives.jpg');
   background-repeat: no-repeat;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 h1 {
+  font-family: 'LastChance', sans-serif;
   text-align: center;
   color: #f7d7be;
 }
 p {
   color: #ffffff;
 }
+
