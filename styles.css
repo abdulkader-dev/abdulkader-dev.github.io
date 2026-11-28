@@ -12,7 +12,7 @@ body {
   position: relative;
   min-height: 100vh;
   font-family: monospace;
-  padding: 35px;
+  /* padding: 35px; */
   cursor: url('cursor.png') 0 0, auto;
 }
 
