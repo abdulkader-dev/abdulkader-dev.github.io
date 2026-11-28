@@ -11,6 +11,7 @@ body {
   margin: 0;
   position: relative;
   min-height: 100vh;
+  font-family: Courier New;
 }
 
 body::before {
@@ -37,5 +38,9 @@ h1 {
 }
 p {
   color: #ffffff;
+}
+.box{
+  border: 1px blue; 
+  padding: 35px;
 }
 
