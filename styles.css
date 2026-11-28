@@ -23,9 +23,9 @@ body::before {
 
   background-image: url('LogoBlack.png');
   background-repeat: repeat;
-  background-size: 30px 30px;
+  background-size: 600px 300px;
 
-  opacity: 0.15; /* Adjust between 0.05 and 0.3 for desired subtlety */
+  opacity: 0.05; /* Adjust between 0.05 and 0.3 for desired subtlety */
   z-index: -1;   /* Places the logos behind all your page content */
   pointer-events: none; /* Ensures the layer never blocks mouse clicks */
 }
