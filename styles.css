@@ -56,8 +56,10 @@ p {
 .box {
   border: 3px outset white; 
   padding: 15px;
-  margin-left: 100px;
-  margin-right: 100px;
+  margin-left: 400px;
+  margin-right: 400px;
+  margin-top: 15px;
+  margin-bottom: 15px;
 }
 
 .img {
