@@ -48,7 +48,7 @@ p {
   text-align: center;
 }
 .box{
-  border: 5px #ffffff; 
+  border: 1px dotted #ffffff; 
   padding: 35px;
 }
 
