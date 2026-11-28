@@ -62,6 +62,10 @@ img {
   border: 3px outset white; 
 }
 
+iframe {
+  border: 3px outset white; 
+}
+
 footer {
   background-color: #a32727;
   padding: 10px;
