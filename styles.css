@@ -36,23 +36,32 @@ body::before {
 
 
 h1 {
+  font-size: 48px;
   font-family: 'LastChance', sans-serif;
   text-align: center;
   color: #f7d7be;
 }
+
 .cursive {
   font-family: cursive;
   color: white;
   text-align: center;
 }
+
 p {
   color: white;
   text-align: center;
 }
+
 .box {
   border: 3px outset white; 
   padding: 15px;
 }
+
+img {
+  border: 3px outset white; 
+}
+
 footer {
   background-color: #a32727;
   padding: 10px;
