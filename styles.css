@@ -12,6 +12,7 @@ body {
   position: relative;
   min-height: 100vh;
   font-family: Courier New;
+  padding: 35px;
 }
 
 body::before {
@@ -26,7 +27,7 @@ body::before {
   background-repeat: repeat;
   background-size: 60px 30px;
 
-  opacity: 0.05;
+  opacity: 0.1;
   z-index: -1;
   pointer-events: none;
 }
