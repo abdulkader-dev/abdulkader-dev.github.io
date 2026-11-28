@@ -7,10 +7,10 @@
 }
 
 body {
-  background-image: url('/archives.jpg');
-  background-repeat: no-repeat;
-  background-position: center;
-  min-height: 100vh
+  background-color: #ff0000;
+  background-image: url('LogoBlack.png');
+  background-repeat: repeat;
+  background-size: cover;
 }
 h1 {
   font-family: 'LastChance', sans-serif;
