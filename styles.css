@@ -11,7 +11,7 @@ body {
   margin: 0;
   position: relative;
   min-height: 100vh;
-  font-family: Courier New;
+  font-family: monospace;
   padding: 35px;
   cursor: url('cursor.png') 0 0, auto;
 }
@@ -38,8 +38,14 @@ h1 {
   text-align: center;
   color: #f7d7be;
 }
+h2 {
+  font-family: cursive;
+  color: #ffffff;
+  text-align: center;
+}
 p {
   color: #ffffff;
+  text-align: center;
 }
 .box{
   border: 5px #ffffff; 
