@@ -10,7 +10,8 @@ body {
   background-color: #ff0000;
   background-image: url('LogoBlack.png');
   background-repeat: repeat;
-  background-size: cover;
+  background-size: 50px 50px;
+  opacity: 0.3;
 }
 h1 {
   font-family: 'LastChance', sans-serif;
