@@ -16,6 +16,7 @@ body {
   cursor: url('cursor.png') 0 0, auto;
 }
 
+/*
 body::before {
   content: "";
   position: absolute;
@@ -32,13 +33,14 @@ body::before {
   z-index: -1;
   pointer-events: none;
 }
+*/
 
 h1 {
   font-family: 'LastChance', sans-serif;
   text-align: center;
   color: #f7d7be;
 }
-h2 {
+.cursive {
   font-family: cursive;
   color: #ffffff;
   text-align: center;
@@ -47,7 +49,7 @@ p {
   color: #ffffff;
   text-align: center;
 }
-.box{
+.box {
   border: 5px outset #ffffff; 
   padding: 35px;
 }
