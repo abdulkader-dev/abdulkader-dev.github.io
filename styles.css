@@ -8,11 +8,28 @@
 
 body {
   background-color: #ff0000;
+  margin: 0;
+  position: relative;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: static;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
   background-image: url('LogoBlack.png');
   background-repeat: repeat;
-  background-size: 50px 50px;
-  opacity: 0.3;
+  background-size: 30px 30px;
+
+  opacity: 0.15; /* Adjust between 0.05 and 0.3 for desired subtlety */
+  z-index: -1;   /* Places the logos behind all your page content */
+  pointer-events: none; /* Ensures the layer never blocks mouse clicks */
 }
+
 h1 {
   font-family: 'LastChance', sans-serif;
   text-align: center;
