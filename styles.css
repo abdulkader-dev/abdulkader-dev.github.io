@@ -16,7 +16,7 @@ body {
   cursor: url('cursor.png') 0 0, auto;
 }
 
-/*
+
 body::before {
   content: "";
   position: absolute;
@@ -29,11 +29,11 @@ body::before {
   background-repeat: repeat;
   background-size: 60px 30px;
 
-  opacity: 0.1;
+  opacity: 0.03;
   z-index: -1;
   pointer-events: none;
 }
-*/
+
 
 h1 {
   font-family: 'LastChance', sans-serif;
