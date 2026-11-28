@@ -13,6 +13,7 @@ body {
   min-height: 100vh;
   font-family: Courier New;
   padding: 35px;
+  style="cursor: url('cursor.png') 0 0, auto !important;"
 }
 
 body::before {
